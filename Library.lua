@@ -2830,11 +2830,4 @@ end
     -- Delay just a little to allow the rest of your UI to be created if this is appended right after construction.
     delay(0.06, wireMinimizeAndRestore)
     
-    -- Expose functions if you want to call manually
-    return {
-    	MinimizeFully = minimizeFully,
-    	RestoreGUI = restoreGUI,
-    	Wire = wireMinimizeAndRestore,
-    }
-    
 return Material
